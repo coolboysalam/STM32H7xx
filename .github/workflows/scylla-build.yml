@@ -7,6 +7,10 @@ on:
     branches:
       - scylla-grblhal-latest
       - scylla-grblhal-20261212-integration
+
+  pull_request:
+    branches:
+      - scylla-grblhal-latest
    
 jobs:
   build:
