@@ -3,6 +3,10 @@ name: Scylla Firmware Build
 on:
   workflow_dispatch:
 
+  pull_request:
+    branches:
+      - scylla-grblhal-latest
+
   push:
     branches:
       - scylla-grblhal-latest
