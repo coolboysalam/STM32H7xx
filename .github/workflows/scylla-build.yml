@@ -6,6 +6,7 @@ on:
   push:
     branches:
       - scylla-grblhal-latest
+      - scylla-grblhal-20261212-integration
    
 jobs:
   build:
