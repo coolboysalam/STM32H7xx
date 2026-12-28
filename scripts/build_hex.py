@@ -143,9 +143,9 @@ if pioenv in SCYLLA_ENVS:
 
 // TMC2160 hardware is driven through the grblHAL TMC5160 compatibility profile.
 #define TRINAMIC_DEFAULT_MICROSTEPS               16
-#define TMC_X_CURRENT                             3500
-#define TMC_Y_CURRENT                             3500
-#define TMC_Z_CURRENT                             3500
+#define TMC_X_CURRENT                             3200
+#define TMC_Y_CURRENT                             3200
+#define TMC_Z_CURRENT                             3200
 #define TMC_X_HOLD_CURRENT_PCT                    50
 #define TMC_Y_HOLD_CURRENT_PCT                    50
 #define TMC_Z_HOLD_CURRENT_PCT                    60
