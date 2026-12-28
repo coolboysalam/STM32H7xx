@@ -44,3 +44,7 @@
 [submodule "keypad"]
 	path = keypad
 	url = https://github.com/grblHAL/Plugin_keypad
+
+[submodule "mpg_transport"]
+	path = mpg_transport
+	url = https://github.com/nickshl/grblHAL_mpg_transport
